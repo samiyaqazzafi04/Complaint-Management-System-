@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CMS Home</title>
+  <style>
+    body {
+      font-family: sans-serif;
+      margin: 0;
+      background: #f7f9fc;
+    }
+    header {
+      background-color: #34495e;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+    nav {
+      background: #2c3e50;
+      text-align: center;
+      padding: 15px;
+    }
+    nav a {
+      color: white;
+      margin: 0 20px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .container {
+      padding: 40px;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Complaint Management System</h1>
+  </header>
+
+  <nav>
+    <a href="register.html">Register</a>
+    <a href="login.html">Login</a>
+    <a href="submit_complaint.html">Submit Complaint</a>
+  </nav>
+
+  <div class="container">
+    <h2>Welcome to CMS</h2>
+    <p>Track and manage complaints easily and quickly.</p>
+  </div>
+</body>
+</html>
+
+
+<head>
+  <meta charset="UTF-8">
+  <title>User Registration</title>
+  <style>
+    body { font-family: Arial; background: #f0f2f5; }
+    form {
+      background: white; max-width: 500px; margin: 40px auto; padding: 30px;
+      border-radius: 10px; box-shadow: 0 0 10px #ccc;
+    }
+    input {
+      width: 100%; padding: 12px; margin: 10px 0; border: 1px solid #ccc;
+      border-radius: 4px;
+    }
+    input[type="submit"] {
+      background-color: #3498db; color: white; border: none; cursor: pointer;
+    }
+    nav {
+      background: #2c3e50;
+      text-align: center;
+      padding: 15px;
+    }
+    nav a {
+      color: white;
+      margin: 0 20px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="login.html">Login</a>
+  </nav>
+
+  <form action="register.php" method="POST">
+    <h2>User Registration</h2>
+    <input type="text" name="fullName" placeholder="Full Name" required>
+    <input type="email" name="userEmail" placeholder="Email" required>
+    <input type="password" name="password" placeholder="Password" required>
+    <input type="text" name="contactNo" placeholder="Contact No">
+    <input type="text" name="address" placeholder="Address">
+    <input type="text" name="state" placeholder="State">
+    <input type="text" name="country" placeholder="Country">
+    <input type="text" name="pincode" placeholder="Pincode">
+    <input type="submit" value="Register">
+  </form>
+</body>
+</html>
+
+<head>
+  <meta charset="UTF-8">
+  <title>Login</title>
+  <style>
+    body { font-family: Arial; background: #eaf0f6; }
+    form {
+      background: white; max-width: 400px; margin: 50px auto; padding: 30px;
+      border-radius: 10px; box-shadow: 0 0 10px #ccc;
+    }
+    input {
+      width: 100%; padding: 12px; margin: 10px 0; border: 1px solid #ccc;
+      border-radius: 4px;
+    }
+    input[type="submit"] {
+      background-color: #2ecc71; color: white; border: none; cursor: pointer;
+    }
+    nav {
+      background: #2c3e50;
+      text-align: center;
+      padding: 15px;
+    }
+    nav a {
+      color: white;
+      margin: 0 20px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    
+  <form action="login.php" method="POST">
+    <h2>Login</h2>
+    <input type="text" name="username" placeholder="Username or Email" required>
+    <input type="password" name="password" placeholder="Password" required>
+    <select name="role">
+      <option value="user">User</option>
+      <option value="admin">Admin</option>
+    </select>
+    <input type="submit" value="Login">
+  </form>
+</body>
+</html>
+
+<head>
+  <meta charset="UTF-8">
+  <title>Submit Complaint</title>
+  <style>
+    body { font-family: Arial; background: #f4f4f4; }
+    form {
+      background: white; max-width: 600px; margin: 40px auto; padding: 30px;
+      border-radius: 10px; box-shadow: 0 0 10px #ccc;
+    }
+    input, select, textarea {
+      width: 100%; padding: 10px; margin: 10px 0;
+      border: 1px solid #ccc; border-radius: 4px;
+    }
+    input[type="submit"] {
+      background-color: #e67e22; color: white; border: none; cursor: pointer;
+    }
+    nav {
+      background: #2c3e50;
+      text-align: center;
+      padding: 15px;
+    }
+    nav a {
+      color: white;
+      margin: 0 20px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    
+
+  <form method="POST" action="submit_complaint.php" enctype="multipart/form-data">
+    <h2>Submit a Complaint</h2>
+
+    
+    <!-- Complaint Category Dropdown -->
+    <select name="category" required>
+      <option value="">Select Complaint Category</option>
+      <option value="IT Service">IT Service</option>
+      <option value="Electronics">Electronics</option>
+      <option value="Technical Difficulties">Technical Difficulties</option>
+      <option value="Product or Service">Product or Service</option>
+      <option value="Communication">Communication</option>
+      <option value="Others">Others</option>
+    </select>
+
+    
+    <!-- Complaint Type -->
+    <select name="complaint prirority" required>
+      <option value="">Select Complaint prirority</option>
+      <option value="High prirority">High prirority</option>
+      <option value="Low prirority">Low prirority</option>
+    </select>
+
+    <!-- Department Dropdown -->
+    <select name="department" required>
+      <option value="">Select Department</option>
+      <option value="Computer Science">Computer Science</option>
+      <option value="Electrical Engineering">Electrical Engineering</option>
+      <option value="Human Resources">Human Resources</option>
+      <option value="Finance">Finance</option>
+      <option value="Facilities Management">Facilities Management</option>
+      <option value="Student Affairs">Student Affairs</option>
+      <option value="Administration">Administration</option>
+      <option value="Others">Others</option>
+    </select>
+
+    
+    <!-- Details -->
+    <textarea name="complaintDetails" placeholder="Enter complaint details" rows="5" required></textarea>
+
+    <!-- File Upload -->
+    <input type="file" name="complaintFile">
+
+    <input type="submit" value="Submit Complaint">
+  </form>
+</body>
+</html>
+
+<head>
+  <meta charset="UTF-8">
+  <title>Complaint Submitted</title>
+  <style>
+    body { font-family: Arial; background-color: #eafaf1; text-align: center; padding: 50px; }
+    .message {
+      background: #ffffff; padding: 30px; margin: auto;
+      box-shadow: 0 0 10px #ccc; border-radius: 8px;
+      max-width: 500px;
+    }
+    .message h2 { color: #2ecc71; }
+    a {
+      display: inline-block; margin-top: 20px; padding: 10px 20px;
+      background: #2ecc71; color: white; text-decoration: none;
+      border-radius: 5px;
+    }
+  </style>
+</head>
+<body>
+  <div class="message">
+    <h2>Complaint Submitted Successfully!</h2>
+    <p>Your complaint has been recorded. We will follow up soon.</p>
+    <a href="submit_complaint.html">Submit Another Complaint</a>
+    <a href="index.html">Return to Home</a>
+  </div>
+</body>
+</html>
+
+
+<head>
+  <meta charset="UTF-8">
+  <title>Employee - Received Complaints</title>
+  <style>
+    body { font-family: Arial; background-color: #eef2f7; margin: 0; }
+    header {
+      background-color: #34495e;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    nav {
+      background-color: #2c3e50;
+      text-align: center;
+      padding: 15px;
+    }
+    nav a {
+      color: white;
+      margin: 0 20px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .container {
+      padding: 30px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background: white;
+      box-shadow: 0 0 10px #ccc;
+    }
+    th, td {
+      padding: 12px;
+      border: 1px solid #ddd;
+      text-align: left;
+    }
+    th {
+      background-color: #2c3e50;
+      color: white;
+    }
+    tr:nth-child(even) {
+      background-color: #f8f8f8;
+    }
+  </style>
+</head>
+<body>
+  
+
+  <header>
+    <h1>Employees Received Complaints</h1>
+  </header>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="received_complaints.html">All Complaints</a>
+    
+  </nav>
+
+  <div class="container">
+    <table>
+      <thead>
+        <tr>
+          <th>Employee Name</th>
+          <th>Department</th>
+          <th>Complaint ID</th>
+          <th>Category</th>
+          <th>Status</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Mr. Ali Raza</td>
+          <td>IT Support</td>
+          <td>105</td>
+          <td>IT Service</td>
+          <td>In Progress</td>
+        </tr>
+        <tr>
+          <td>Ms. Sana Ahmed</td>
+          <td>Admin Department</td>
+          <td>108</td>
+          <td>Communication</td>
+          <td>Resolved</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+</body>
+</html>
+
+
+
+<head>
+  <meta charset="UTF-8">
+  <title>Users Who Filed Complaints</title>
+  <style>
+    body { font-family: Arial; background-color: #f2f6fa; margin: 0; }
+    header {
+      background-color: #34495e;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    nav {
+      background-color: #2c3e50;
+      text-align: center;
+      padding: 15px;
+    }
+    nav a {
+      color: white;
+      margin: 0 20px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .container {
+      padding: 30px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background: white;
+      box-shadow: 0 0 10px #ccc;
+    }
+    th, td {
+      padding: 12px;
+      border: 1px solid #ddd;
+      text-align: left;
+    }
+    th {
+      background-color: #2c3e50;
+      color: white;
+    }
+    tr:nth-child(even) {
+      background-color: #f9f9f9;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Users Filed Complaints</h1>
+  </header>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="received_complaints.html">All Complaints</a>
+    
+  </nav>
+
+  <div class="container">
+    <table>
+      <thead>
+        <tr>
+          <th>User Name</th>
+          <th>User ID</th>
+          <th>Department</th>
+          <th>Complaint ID</th>
+          <th>Category</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Areeba Khan</td>
+          <td>U001</td>
+          <td>Computer Science</td>
+          <td>105</td>
+          <td>IT Service</td>
+        </tr>
+        <tr>
+          <td>Bilal Aslam</td>
+          <td>U014</td>
+          <td>Electrical Engineering</td>
+          <td>108</td>
+          <td>Electronics</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+</body>
+</html>
